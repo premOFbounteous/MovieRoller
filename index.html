@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Movie Roller</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>    
+    <!-- Update the heroSection structure -->
+    <section class="heroSection">
+        <nav class="navbar">
+            <div class="logo">
+                <img src="assets\logo (2).png" alt="Movie Roller Logo" width="50" height="50">
+                <span>Movie Roller</span>
+            </div>
+            <ul class="navLinks">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <form id="movieSearchForm" class="navbarSearch">
+                <input type="text" id="movieSearchInput" placeholder="Search for a movie..." required>
+                <button type="submit"><i class="fas fa-search"></i></button>
+            </form>
+        </nav>
+        
+        <div class="heroBackground" id="heroBackground">
+            <!-- Dynamic background will be set via CSS/JS -->
+        </div>
+        
+        <div class="heroContent">
+            <div class="featuredMovie" id="featuredMovie">
+                <h1 class="movieTitle">The Covenant</h1>
+                <div class="movieMeta">
+                    <span class="year">2023</span>
+                    <span class="rating">12+</span>
+                    <span class="duration">2h 03min</span>
+                    <span class="genre">War/Action</span>
+                </div>
+                <p class="movieDescription">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi commodo 
+                    felis tempor augue tristique, eget dignissim sapien amare.
+                </p>
+                <div class="actionButtons">
+                    <button class="watchBtn"><i class="fas fa-play"></i> WATCH</button>
+                    <button class="myListBtn"><i class="fas fa-plus"></i> MY LIST</button>
+                </div>
+            </div>
+            
+            <div class="movieCarousel">
+                <button class="carouselBtn left" id="carouselLeft">&#8249;</button>
+                <div class="carouselTrack" id="carouselTrack">
+                    <!-- JS will fill this -->
+                </div>
+                <button class="carouselBtn right" id="carouselRight">&#8250;</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="subscriber" id="contact">
+        <div class="subscriber-container">
+            <div class="subscriber-content">
+                <h2>Stay Updated with Latest Movies</h2>
+                <p>Subscribe to our newsletter and never miss new releases, exclusive content, and special offers!</p>
+                <form id="subscribeForm">
+                    <div class="input-group">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" placeholder="Enter your email address" required>
+                    </div>
+                    <button type="submit">
+                        <span>Subscribe</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </form>
+                <div class="subscription-features">
+                    <div class="feature">
+                        <i class="fas fa-bell"></i>
+                        <span>New Release Alerts</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-ticket-alt"></i>
+                        <span>Exclusive Offers</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-ban"></i>
+                        <span>Cancel Anytime</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq-section" id="faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-container">
+        <div class="faq-item">
+            <div class="faq-question">
+                <h3>How do I create an account?</h3>
+                <span class="faq-plus">+</span>
+            </div>
+            <div class="faq-answer">
+                <p>You can create an account by clicking the "Sign Up" button at the top right corner. Fill in your details and follow the verification process.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <h3>What payment methods do you accept?</h3>
+                <span class="faq-plus">+</span>
+            </div>
+            <div class="faq-answer">
+                <p>We accept all major credit cards, PayPal, and various digital payment methods. Subscription can be cancelled anytime.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <h3>Can I download movies to watch offline?</h3>
+                <span class="faq-plus">+</span>
+            </div>
+            <div class="faq-answer">
+                <p>Yes, premium members can download movies for offline viewing on our mobile app. Downloads expire after 48 hours.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <h3>What is the streaming quality?</h3>
+                <span class="faq-plus">+</span>
+            </div>
+            <div class="faq-answer">
+                <p>We offer streaming quality up to 4K HDR, depending on your subscription plan and internet connection speed.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<section>
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="social-icons">
+        <a href="https://github.com/yourusername" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/in/yourusername" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="mailto:youremail@example.com"><i class="fas fa-envelope"></i></a>
+      </div>
+      <p>&copy; 2025 Movie Roller. All rights reserved.</p>
+    </div>
+  </footer>
+</section>
+
+
+    
+    <script src="index.js"></script>
+</body>
+</html>
